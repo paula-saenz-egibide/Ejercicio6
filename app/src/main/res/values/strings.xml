@@ -1,0 +1,46 @@
+<resources>
+
+    <string name="app_name">My Application</string>
+    <string name="action_settings">Settings</string>
+
+
+    <!-- Labels -->
+    <string name="first_fragment_label">Inicio</string>
+    <string name="second_fragment_label">Insertar Datos</string>
+    <string name="third_fragment_label">Comprar Vehículos</string>
+    <string name="fourth_fragment_label">Detalles del Vehículo</string>
+
+    <!-- Fragment 1 -->
+    <string name="bienvenida">Bienvenido</string>
+    <string name="bienvenida_usuario">Bienvenido %1$s %2$s</string>
+    <string name="vehiculos_comprados_titulo">Vehículos comprados:</string>
+    <string name="vehiculo_item">- %1$s</string>
+    <string name="imagen_coche_desc">Imagen de vehículo</string>
+
+    <!-- Botones -->
+    <string name="insertar_datos">Insertar Datos</string>
+    <string name="comprar">Comprar</string>
+
+    <!-- Fragment 2 -->
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellidos">Apellidos</string>
+    <string name="hint_edad">Edad</string>
+    <string name="btn_insertar">Insertar</string>
+
+    <!-- Fragment 3 -->
+    <string name="error_insertar_datos">Por favor, inserta los datos primero</string>
+    <string name="error_menor_16">No puedes ver vehículos con menos de 16 años</string>
+    <string name="error_no_disponibles">No hay vehículos disponibles para tu edad</string>
+
+    <!-- Fragment 4 -->
+    <string name="tipo_vehiculo">Tipo: %1$s</string>
+    <string name="nombre_vehiculo">%1$s</string>
+    <string name="precio_vehiculo">Precio: €%1$s</string>
+    <string name="toast_comprado">Has comprado: %1$s</string>
+
+    <!-- TOASTS -->
+    <string name="toast_insertar_datos">Primero inserta los datos</string>
+    <string name="toast_campos_vacios">Rellena todos los campos</string>
+    <string name="toast_edad_invalida">Edad debe estar entre 16 y 80</string>
+
+</resources>
