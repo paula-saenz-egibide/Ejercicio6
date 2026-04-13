@@ -9,6 +9,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.myapplication.adapter.VehiculoAdapter
 import com.example.myapplication.databinding.FragmentThirdBinding
 
+
 class ThirdFragment : Fragment() {
 
     private var _binding: FragmentThirdBinding? = null
@@ -31,7 +32,10 @@ class ThirdFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         val main = activity as MainActivity
-        val usuario = main.usuario
+        //val usuario = main.usuario
+        val viewModel = main.viewModel
+        val usuario = viewModel.usuario
+        val lista = viewModel.vehiculosDisponibles
 
         if (usuario == null) {
             Toast.makeText(requireContext(), getString(R.string.error_insertar_datos), Toast.LENGTH_SHORT).show()
@@ -39,7 +43,6 @@ class ThirdFragment : Fragment() {
             return
         }
 
-        val lista = main.vehiculosDisponibles
 
         val listaFiltrada = when {
             usuario.edad < 16 -> {

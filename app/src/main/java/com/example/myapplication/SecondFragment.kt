@@ -52,7 +52,7 @@ class SecondFragment : Fragment() {
             return
         }
 
-        main.usuario = Usuario(nombre, apellidos, edad)
+        main.viewModel.guardarUsuario(nombre, apellidos, edad)
         findNavController().navigate(R.id.action_SecondFragment_to_FirstFragment)
     }
 

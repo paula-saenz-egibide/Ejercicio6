@@ -28,8 +28,11 @@ class FirstFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        /*val main = activity as MainActivity
+        val usuario = main.usuario*/
         val main = activity as MainActivity
-        val usuario = main.usuario
+        val viewModel = main.viewModel
+        val usuario = viewModel.usuario
 
         val texto = StringBuilder()
 
@@ -45,12 +48,12 @@ class FirstFragment : Fragment() {
             texto.append(getString(R.string.bienvenida))
         }
 
-        if (main.vehiculosComprados.isNotEmpty()) {
+        if (viewModel.vehiculosComprados.isNotEmpty()) {
             texto.append("\n")
             texto.append(getString(R.string.vehiculos_comprados_titulo))
             texto.append("\n")
 
-            main.vehiculosComprados.forEach {
+            viewModel.vehiculosComprados.forEach {
                 texto.append(getString(R.string.vehiculo_item, it))
                 texto.append("\n")
             }
@@ -79,13 +82,15 @@ class FirstFragment : Fragment() {
 
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
         val main = activity as MainActivity
+        val viewModel = main.viewModel
+
         return when (item.itemId) {
             R.id.menu_insertar -> {
                 findNavController().navigate(R.id.action_FirstFragment_to_SecondFragment)
                 true
             }
             R.id.menu_comprar -> {
-                if (main.usuario == null) {
+                if (viewModel.usuario == null) {
                     Toast.makeText(requireContext(), getString(R.string.toast_insertar_datos), Toast.LENGTH_SHORT).show()
                 } else {
                     findNavController().navigate(R.id.action_FirstFragment_to_ThirdFragment)

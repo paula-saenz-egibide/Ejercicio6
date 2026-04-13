@@ -12,6 +12,8 @@ import com.example.myapplication.databinding.ActivityMainBinding
 import com.example.myapplication.modelo.Usuario
 import com.example.myapplication.modelo.Vehiculo
 import com.google.android.material.snackbar.Snackbar
+import androidx.activity.viewModels
+import com.example.myapplication.modelo.MainViewModel
 
 class MainActivity : AppCompatActivity() {
 
@@ -19,7 +21,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var appBarConfiguration: AppBarConfiguration
 
     // Variable global del usuario
-    var usuario: Usuario? = null
+   /* var usuario: Usuario? = null
     val vehiculosDisponibles = listOf(
         Vehiculo("Seat Ibiza", "coche", 12000.0),
         Vehiculo("Audi A3", "coche", 25000.0),
@@ -29,6 +31,9 @@ class MainActivity : AppCompatActivity() {
         Vehiculo("Kawasaki Ninja 400", "moto", 6000.0)
     )
     val vehiculosComprados = mutableListOf<String>()
+
+    */
+    val viewModel: MainViewModel by viewModels()
 
 
     override fun onCreate(savedInstanceState: Bundle?) {

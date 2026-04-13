@@ -51,8 +51,7 @@ class FourthFragment : Fragment() {
 
     private fun comprarVehiculo() {
         val main = activity as MainActivity
-        nombre?.let { main.vehiculosComprados.add(it) }
-
+        nombre?.let { main.viewModel.comprarVehiculo(it) }
         Toast.makeText(requireContext(), getString(R.string.toast_comprado, nombre), Toast.LENGTH_SHORT).show()
 
         findNavController().navigate(R.id.FirstFragment)
